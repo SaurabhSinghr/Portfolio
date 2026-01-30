@@ -1,0 +1,70 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    background: #0f172a;
+    color: #e5e7eb;
+    line-height: 1.6;
+}
+
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+    background: linear-gradient(135deg, #2563eb, #1e40af);
+}
+
+.hero h1 {
+    font-size: 3rem;
+}
+
+.hero p {
+    margin-top: 10px;
+    opacity: 0.9;
+}
+
+.links a {
+    display: inline-block;
+    margin: 15px 10px;
+    color: #fff;
+    text-decoration: none;
+    border: 1px solid #fff;
+    padding: 8px 16px;
+    border-radius: 6px;
+}
+
+.section {
+    max-width: 1000px;
+    margin: auto;
+    padding: 60px 20px;
+}
+
+.section h2 {
+    margin-bottom: 20px;
+    color: #60a5fa;
+}
+
+.skills span {
+    display: inline-block;
+    background: #1e293b;
+    padding: 8px 14px;
+    margin: 6px;
+    border-radius: 6px;
+}
+
+.card {
+    background: #020617;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    background: #020617;
+    opacity: 0.7;
+}
